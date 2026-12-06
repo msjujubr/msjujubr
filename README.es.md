@@ -5,8 +5,7 @@
 Estudiante de **Ingeniería de Computación**, fascinada por la computación y sus aplicaciones en bioinformática, diseño de fármacos, computación científica, ciberseguridad, control, realidad virtual y realidad aumentada.
 
 - 📌 [Portafolio - Trayectoria académica y de diseño](https://msjujubr.github.io/portfolio/)
-- 🏢 CEFET - Campus V  
-- 🤖 Grupo PET - Ingeniería Mecatrónica  
+- 🏢 UFCI - Campus V
 
 ### 🔬 Intereses de investigación
 
@@ -28,7 +27,7 @@ Estudiante de **Ingeniería de Computación**, fascinada por la computación y s
 ---
 
 ### 📚 Formación Académica
-- 📝 Cursando Ingeniería en Computación en CEFET-MG  
+- 📝 Cursando Ingeniería en Computación en UFCI-MG  
 - 🤖 Curso de Robótica en FLEEK  
 - 🖥️ Introducción a la Programación y Robótica (PROROBOT), CEFET-MG  
 - 📓 Técnico en Administración  
