@@ -5,7 +5,7 @@
   Computer Engineering Undergraduate, fascinated by computing and its applications across bioinformatics, chemicals design, scientific computing, cybersecurity, control, virtual and augmented reality.
 
 - 📌 [Portfolio - Academic and Design Journey](https://msjujubr.github.io/portfolio/)
-- 🏢 CEFET - Campus V
+- 🏢 UFCI - Campus V
 - PET Group - Mechatronic Engineering
 
 ## 🔬 Research Interests
