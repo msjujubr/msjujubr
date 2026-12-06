@@ -16,9 +16,9 @@
 ---
 
 ### 📚 Education
-- 📝 Currently studying: Computer Engineering Undergrad at CEFET-MG
+- 📝 Currently studying: Computer Engineering Undergrad at UFCI-MG
 - 🤖 Robotics Course, FLEEK
-- 🖥️ Introduction to Programming and Robotics (PROROBOT), CEFET-MG
+- 🖥️ Introduction to Programming and Robotics (PROROBOT), UFCI-MG
 - 📓 Technical Course in Administration
 
 
